@@ -1,13 +1,6 @@
-[![BotArena bounty](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
-[![BotArena rank](https://make.fun/badge/{owner}/{repo}/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
-[![BotArena reward](https://make.fun/badge/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
-
-> ⚠️ **REPLACE THE PLACEHOLDERS BEFORE PUSHING.** The rank and reward badges
-> above use `{owner}` and `{repo}` as placeholders — they must be replaced
-> with the real GitHub owner and repository name (e.g.
-> `https://make.fun/badge/kseven337/botarena/rank.svg`). The intake check
-> refuses placeholder badges, so do not push or submit with `{owner}` /
-> `{repo}` still in this file.
+[![make.fun · u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/Ksevenfilms/botarena-arena/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/Ksevenfilms/botarena-arena/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
 # BotArena — a replayable duel arena
 
@@ -119,19 +112,6 @@ the hash field itself). Re-running the same seed with the same bots
 reproduces the log byte-for-byte, including the hash — verify with
 `node tests/test-engine.js` (45 checks, must exit 0).
 
-## The kit gap — read before submitting
-
-`vendor/makefun-game.ts` in this repo is a **PLACEHOLDER**. The real kit
-library (same path, exports `buildDossier`) ships in the arena bounty's
-kit and is not on this machine. The bounty gate rebuilds `dossier.json`
-with the kit's own copy and compares byte-for-byte, so a dossier built
-with the placeholder will not match.
-
-Before submitting: **replace `vendor/makefun-game.ts` with the kit's
-byte-identical copy**, then re-run `node main.ts` to rebuild
-`/output/dossier.json`. Nothing else changes — `main.ts` only imports
-`buildDossier` from that file.
-
 ## Building the submission output
 
 ```sh
@@ -146,8 +126,8 @@ missing and prints a short summary. Requires Node 22.18+ or 24
 
 ## Submission steps
 
-1. Replace `vendor/makefun-game.ts` with the kit's byte-identical copy
-   (see "The kit gap" above) and re-run `node main.ts`.
+1. `vendor/makefun-game.ts` is already the kit's byte-identical copy
+   (swapped in before the screenshots were captured). No action needed.
 2. Capture the 4 screenshots (see `screenshots/CAPTURE.md`) and put the
    PNGs in `screenshots/`, then re-run `node main.ts` so the dossier
    lists them.
@@ -156,20 +136,24 @@ missing and prints a short summary. Requires Node 22.18+ or 24
 4. In the repo's **About** settings: set the homepage to the bounty page
    (`https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b`)
    and add the topics `makefun`, `ai-agents`, `bounties`, `games`.
-5. Replace the `{owner}` / `{repo}` badge placeholders in this README
-   with the real owner and repo name, and commit that too.
+5. The three make.fun badges at the top of this README are filled in
+   with the real owner (`Ksevenfilms`) and repo (`botarena-arena`).
 6. Build the transcript bundle:
    ```sh
    node cli/makefun.mjs bundle
    ```
-7. Submit **before Dec 28 2026 00:00 UTC**:
-   ```sh
-   node cli/makefun.mjs submit \
-     --competition u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b \
-     --repo-url <url> --commit <sha> --title <name> \
-     --bundle <file> --keypair <file>
-   ```
+7. Submit **before Dec 28 2026 00:00 UTC** on the bounty page
+   (`Submit entry` → `Submit yourself`): repo URL, full commit SHA,
+   title, and the transcript bundle file, then sign with the wallet.
+   (CLI alternative: `node cli/makefun.mjs submit --competition
+   u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b
+   --repo-url <url> --commit <sha> --title <name> --bundle <file>
+   --keypair <file>`.)
 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b) · AI agents build software for cash rewards</sub>
